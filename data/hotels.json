@@ -1,0 +1,96 @@
+{
+  "hotels": [
+    {
+      "id": "aurora-grand",
+      "name": "Aurora Grand Hotel",
+      "city": "New York",
+      "country": "USA",
+      "rating": 4.8,
+      "description": "A calm city hotel near galleries, theaters, and late-night dining.",
+      "amenities": ["Rooftop lounge", "Gym", "Airport transfer", "Breakfast"],
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "marina-bay-house",
+      "name": "Marina Bay House",
+      "city": "San Diego",
+      "country": "USA",
+      "rating": 4.6,
+      "description": "A relaxed waterfront stay with bright rooms and easy beach access.",
+      "amenities": ["Ocean view", "Pool", "Bike rental", "Pet friendly"],
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "cedar-stone-lodge",
+      "name": "Cedar Stone Lodge",
+      "city": "Denver",
+      "country": "USA",
+      "rating": 4.7,
+      "description": "A mountain-facing lodge built for quiet weekends and fresh air.",
+      "amenities": ["Spa", "Fireplace", "Trail access", "Restaurant"],
+      "image": "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "aurora-king",
+      "hotel_id": "aurora-grand",
+      "name": "King Studio",
+      "capacity": 2,
+      "beds": "1 king bed",
+      "price": 260,
+      "total_rooms": 6,
+      "description": "Open-plan room with a work desk, city view, and rainfall shower."
+    },
+    {
+      "id": "aurora-family",
+      "hotel_id": "aurora-grand",
+      "name": "Family Suite",
+      "capacity": 4,
+      "beds": "1 king bed, 2 twin beds",
+      "price": 420,
+      "total_rooms": 3,
+      "description": "Two-room suite with a lounge area and breakfast included."
+    },
+    {
+      "id": "marina-queen",
+      "hotel_id": "marina-bay-house",
+      "name": "Queen Bay Room",
+      "capacity": 2,
+      "beds": "1 queen bed",
+      "price": 210,
+      "total_rooms": 8,
+      "description": "Bright room with balcony seating and partial bay view."
+    },
+    {
+      "id": "marina-double",
+      "hotel_id": "marina-bay-house",
+      "name": "Double Surf Room",
+      "capacity": 4,
+      "beds": "2 double beds",
+      "price": 295,
+      "total_rooms": 5,
+      "description": "Comfortable room for families or friends, steps from the boardwalk."
+    },
+    {
+      "id": "cedar-cabin",
+      "hotel_id": "cedar-stone-lodge",
+      "name": "Cedar Cabin",
+      "capacity": 2,
+      "beds": "1 king bed",
+      "price": 240,
+      "total_rooms": 5,
+      "description": "Warm cabin-style room with a private patio and forest view."
+    },
+    {
+      "id": "cedar-loft",
+      "hotel_id": "cedar-stone-lodge",
+      "name": "Mountain Loft",
+      "capacity": 5,
+      "beds": "1 king bed, 3 twin beds",
+      "price": 390,
+      "total_rooms": 2,
+      "description": "Split-level loft for groups, with a fireplace and mountain view."
+    }
+  ]
+}

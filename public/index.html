@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>StayPilot Hotel Reservations</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Hotel reservation support app</p>
+          <h1>StayPilot</h1>
+          <p class="intro">
+            Search static hotel inventory from SQLite, check availability, and create a reservation in one flow.
+          </p>
+        </div>
+        <div class="stat">
+          <span>SQLite-backed</span>
+          <strong>3 hotels</strong>
+        </div>
+      </section>
+
+      <section class="search-panel" aria-label="Search hotels">
+        <label>
+          City
+          <input id="city" type="search" placeholder="Any city" />
+        </label>
+        <label>
+          Check-in
+          <input id="checkIn" type="date" />
+        </label>
+        <label>
+          Check-out
+          <input id="checkOut" type="date" />
+        </label>
+        <label>
+          Guests
+          <input id="guests" type="number" min="1" max="5" value="2" />
+        </label>
+        <button id="searchButton">Search</button>
+      </section>
+
+      <section class="content-grid">
+        <div>
+          <div class="section-heading">
+            <h2>Available stays</h2>
+            <span id="resultCount"></span>
+          </div>
+          <div id="hotels" class="hotel-list"></div>
+        </div>
+
+        <aside class="booking-panel" aria-label="Reservation form">
+          <h2>Reservation</h2>
+          <p id="selectedRoom" class="muted">Choose a room to start.</p>
+          <form id="bookingForm">
+            <input id="roomId" type="hidden" />
+            <label>
+              Guest name
+              <input id="guestName" required placeholder="Maya Cohen" />
+            </label>
+            <label>
+              Email
+              <input id="email" required type="email" placeholder="maya@example.com" />
+            </label>
+            <button id="bookButton" disabled>Reserve room</button>
+          </form>
+          <div id="message" class="message" role="status"></div>
+
+          <div class="learning-card">
+            <h3>Pattern being practiced</h3>
+            <p>
+              This app demonstrates a safe support workflow: static seed data, searchable state, input validation,
+              and a clear booking result that can be tested by Codex.
+            </p>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
